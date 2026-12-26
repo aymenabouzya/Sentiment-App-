@@ -1,0 +1,13 @@
+[OK] roue présente : sentiment_app-1.0.0-py3-none-any.whl
+[OK] distribution source présente : sentiment_app-1.0.0.tar.gz
+[OK] aucun autre fichier dans dist/ : sentiment_app-1.0.0-py3-none-any.whl, sentiment_app-1.0.0.tar.gz
+[OK] modèle embarqué dans la roue
+[OK] métadonnées de la roue conformes
+[OK] commande « sentiment » déclarée
+[OK] pas de tests dans la roue
+[OK] CHANGELOG.md décrit cette version : [1.0.0]
+[OK] étiquette Git sur le dernier commit : v1.0.0
+[OK] installation de la roue dans un environnement neuf : [notice] To update, run: C:\Users\aymen\AppData\Local\Temp\verification-livrable-3er_wi8p\env\Scripts\python.exe -m pip install --upgrade pip
+[OK] tests lancés sur le paquet installé : 6 passed in 16.54s
+[OK] commande installée : {"label": "positive", "score": 0.7705}
+Bilan : CONFORME
